@@ -1,12 +1,38 @@
-## Tac Writer - Academic Writing Assistant.
+## Creating organized paragraphs
 
 
-Tac Writer is a tool based on the TAC technique (Continued Argumentation Technique) and the Pomodoro method, known for promoting greater focus for various activities. We must first explain what this method and technique involve, and then present the application's functionalities. Developed by Narayan Silva, the TAC technique helps writers develop an idea or explain a concept in an organized manner, separating the paragraph into different stages: introduction, argument, citation, and conclusion. Depending on the complexity or scope of what is being elaborated, a conclusion is not possible within a single paragraph. To address this, a new paragraph begins where the introduction is an "argumentative resumption," that is, it clearly indicates that this new paragraph intends to continue the previous argumentation. This prevents the argumentation from becoming excessively long, causing reader fatigue.
+* Use Introduction for each beginning of a new paragraph. In this field you should say in a few words what this paragraph is about.
 
-Once it is understood that a new paragraph can directly continue the same subject, let's see how we can work on each stage of paragraph construction. In the Introduction, we should present what will be addressed explicitly and directly, while in the Argument we develop the theme, trying to indicate processes, problem resolution, and answers to questions. Citation, in turn, is nothing more than the help we resort to in order to support our argumentation. It can provide data through a direct quotation with four lines or more, or a shorter quotation, whether direct or indirect. In the first case of citation, one should use the "Citation" dialog box, while in other cases, the citation should remain without special formatting, together with the rest of the paragraph, in which case it should be written within the "Argument" dialog box itself. The Conclusion, no less important, serves to close an idea. Thus, using the TAC technique can promote greater content absorption by the reader, as well as ensure more organization, facilitating writing for those who write.
+* Use Argument to develop the idea of a paragraph. So that it doesn't become tiresome for the reader, each paragraph should contain 1 to 2 Argument fields.
 
-The Tac Writer program uses the Pomodoro method, by Italian Francesco Cirillo, as an aid in time management. Let's note that sometimes the writing process causes us mental fatigue when done for long periods without breaks. At other times, conversely, we dedicate little time and get distracted quickly. One way to work around these fluctuations and ensure more productivity with less fatigue is to organize time well. Recent research showed that the Pomodoro method is already one of the most used for studies in general:
+* Use Quote for direct quotes that contain 4 lines or more. For direct quotes of up to three lines, there is no need for special formatting; in this case, make the quote within Argument.
 
-"Among the most frequently reported study techniques are: use of summaries (88.4%), reading (77.5%), questions and exercises (71.3%), outlines (65.9%) and the Pomodoro study method (63.6%). Less than half of respondents reported also using group studies (48.8%), flashcards and mind maps (47.3%, each). The average weekly time dedicated to studies, excluding classroom time, was 11.78 hours (Standard deviation = 7.98) (2023, p.5)"
+* Use Conclusion to finalize an idea. Use key words to indicate that you are concluding the discussion.
 
-This method works with time distribution in two stages: study time and rest time. Twenty-five minutes are dedicated to the activity, followed by a 5-minute break. After four cycles, the person can either finish or increase the rest time to 25 minutes. Therefore, using the Pomodoro method can assist in a more efficient and less tiring writing process for most people.
+_Introduction as "Argumentative Resumption": Sometimes, explaining a concept or elaborating an idea cannot be finished in a single paragraph, given its complexity. In these cases, a paragraph can end with the Argument box and in the new paragraph it begins with Introduction, using key words that clearly indicate that the paragraph being started is a continuation of the previous one.
+
+For indirect quote always use the Argument box._
+
+### Example 1: Complete paragraph, low complexity.
+
+**Introduction:** BigCommunity emerged from the community's desire to use BigLinux with other "flavors".
+
+**Quote:** "Although a distro may perform satisfactorily, bring exclusive tools, meet specific demands of a region, adaptation to the graphical interface is a crucial step in a user's journey, the importance of this stage is such that many users decide on a Linux distro based on its interface as the main requirement of their choices". (2025, p.1)
+
+**Argument:** The attempt to reconcile the community's desire with the differentials that BigLinux already presented was what drove the Big Community project. In it, the community comes together (not without help from the devs) to create other ISOs with other interfaces. Currently, there are three: Big Gnome, Big XFCE and Big Cinnamon.
+
+**Conclusion:** It was, then, because of this project, that BigLinux expanded its reach, reached more users and engaged them to actively participate in creating the system that is always seeking improvement.
+
+### Example 2: Interconnected paragraphs, greater complexity.
+
+**Introduction:** Lacan continues talking about the two narcissisms, he establishes that there is a narcissism that relates to body image and that gives unity to the subject, gives form to his Umwelt [environment] (1953, p. 131).
+
+Argument: It is the imaginary organization of the image that is produced from the concave mirror, its insertion in the world at the same time as real objects. Freud had already called this Ideal-Ich (ego ideal). And there would be, then, another narcissism beyond reflection, which deals with the relationship with the other.
+
+**Argument:** To speak of this relationship with the other in the second narcissism, another term from Freud is taken up, Ich-Ideal (ideal ego), which is positioned as that which "allows man to situate exactly what in his being has the fundamental libidinal imaginary relationship with the world in general, that is, allows him to 'see' in his place, structure, based on this place, on his world, what is properly his being" (1953, p. 132). He also adds that the subject sees his being in this reflection in the relationship with the other, in relation to the Ich-Ideal.
+
+**Introduction (argumentative resumption):** The second mirror, then, marks another type of opposition, that already announced by Freud, the Ich-Ideal as the opposite form to the Ideal-Ich (1953, p. 154).
+
+**Argument:** The Ego Ideal articulates, as we have seen, the Imaginary and the Real, while the Ideal Ego, Lacan locates in the relationship with the other, in that which his "being" is formed for the world from this other, he says that "it is the symbolic relationship that defines the position of the subject as seer [one who sees]. It is the word, the symbolic function that can(...) define the greater or lesser degree of perfection, completeness, approximation of the imaginary" (1953, p.160).
+
+**Conclusion:** In this way, Lacan uses the second mirror to show the relationship between Symbolic and Imaginary in the constitution of the subject.
