@@ -9,9 +9,9 @@
 
 * Use Conclusion to finalize an idea. Use key words to indicate that you are concluding the discussion.
 
-_Introduction as "Argumentative Resumption": Sometimes, explaining a concept or elaborating an idea cannot be finished in a single paragraph, given its complexity. In these cases, a paragraph can end with the Argument box and in the new paragraph it begins with Introduction, using key words that clearly indicate that the paragraph being started is a continuation of the previous one.
+_Introduction as "Argumentative Resumption": Sometimes, explaining a concept or elaborating an idea cannot be finished in a single paragraph, given its complexity. In these cases, a paragraph can end with the Argument box and in the new paragraph it begins with Introduction, using key words that clearly indicate that the paragraph being started is a continuation of the previous one._
 
-For indirect quote always use the Argument box._
+_For indirect quote always use the Argument box._
 
 ### Example 1: Complete paragraph, low complexity.
 
