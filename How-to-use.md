@@ -27,7 +27,7 @@ _For indirect quote always use the Argument box._
 
 **Introduction:** Lacan continues talking about the two narcissisms, he establishes that there is a narcissism that relates to body image and that gives unity to the subject, gives form to his Umwelt [environment] (1953, p. 131).
 
-Argument: It is the imaginary organization of the image that is produced from the concave mirror, its insertion in the world at the same time as real objects. Freud had already called this Ideal-Ich (ego ideal). And there would be, then, another narcissism beyond reflection, which deals with the relationship with the other.
+**Argument:** It is the imaginary organization of the image that is produced from the concave mirror, its insertion in the world at the same time as real objects. Freud had already called this Ideal-Ich (ego ideal). And there would be, then, another narcissism beyond reflection, which deals with the relationship with the other.
 
 **Argument:** To speak of this relationship with the other in the second narcissism, another term from Freud is taken up, Ich-Ideal (ideal ego), which is positioned as that which "allows man to situate exactly what in his being has the fundamental libidinal imaginary relationship with the world in general, that is, allows him to 'see' in his place, structure, based on this place, on his world, what is properly his being" (1953, p. 132). He also adds that the subject sees his being in this reflection in the relationship with the other, in relation to the Ich-Ideal.
 
