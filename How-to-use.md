@@ -23,7 +23,7 @@ _For indirect quote always use the Argument box._
 
 **Conclusion:** It was, then, because of this project, that BigLinux expanded its reach, reached more users and engaged them to actively participate in creating the system that is always seeking improvement.
 
-### Example 2: Interconnected paragraphs, greater complexity.
+### Example 2: Interconnected paragraphs, higher complexity.
 
 **Introduction:** Lacan continues talking about the two narcissisms, he establishes that there is a narcissism that relates to body image and that gives unity to the subject, gives form to his Umwelt [environment] (1953, p. 131).
 
