@@ -238,8 +238,8 @@ All examples follow the same visual pattern with color-coded components to make 
 |----------|---------|---------|
 | **Single concept** | Simple Paragraph | Vertebrate definition |
 | **Definition + Supporting Evidence** | Simple + Quote | BigCommunity + technology quote |
-| **Complex theory** | Interconnected Paragraphs | Psychoanalysis + ECE |
-| **Needs clarification in 2 parts** | Argument Resumption | ECE long-term impacts |
+| **Complex theory** | Interconnected Paragraphs | Psychoanalysis + ECE - it uses Argument Resumption|
+
 
 ---
 
