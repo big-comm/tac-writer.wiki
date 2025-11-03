@@ -197,6 +197,6 @@ Ready to organize your writing? Start by:
 
 **Happy Writing! ✍️**
 
-*For more information about Tac Writer, visit our [documentation](#) or [contact support](#).*
+*For more information about Tac Writer, visit our [documentation](#) or [contact support](https://github.com/big-comm/tac-writer/issues).*
 
 </div>
