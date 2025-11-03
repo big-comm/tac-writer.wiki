@@ -42,7 +42,7 @@ Título 2: Redes sociais e educação
 
 **Exemplo de uso:**
 ```
-"_A fala sempre ultrapassa o falante, o falante é um falado. - Jacques Lacan_"
+"A fala sempre ultrapassa o falante, o falante é um falado. - Jacques Lacan"
 ```
 ---
 
