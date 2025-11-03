@@ -42,7 +42,7 @@ Título 2: Redes sociais e educação
 
 **Exemplo de uso:**
 
-"_A estrutura deve ser tomada no sentido em que é mais real, em que é o próprio real. - Jacques Lacan_"
+"_A fala sempre ultrapassa o falante, o falante é um falado. - Jacques Lacan_"
 
 ---
 
