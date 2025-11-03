@@ -19,7 +19,7 @@ _For indirect quote always use the Argument box._
 
 **Introduction:** BigCommunity emerged from the community's desire to use BigLinux with other "flavors".
 
-**Quote:** "Although a distro may perform satisfactorily, bring exclusive tools, meet specific demands of a region, adaptation to the graphical interface is a crucial step in a user's journey, the importance of this stage is such that many users decide on a Linux distro based on its interface as the main requirement of their choices". (2025, p.1)
+**Quote:** "Although a distro may perform satisfactorily, bring exclusive tools and a large repository with several packages, and even meet specific demands of a region, the process of adaptation to the graphical interface is a crucial step in a user's journey. The importance of this stage is such that many users decide on a Linux distro based on its interface as the main requirement of their choices, even if they have to give up upon other features". (2025, p.1)
 
 **Argument:** The attempt to reconcile the community's desire with the differentials that BigLinux already presented was what drove the Big Community project. In it, the community comes together (not without help from the devs) to create other ISOs with other interfaces. Currently, there are three: Big Gnome, Big XFCE and Big Cinnamon.
 
