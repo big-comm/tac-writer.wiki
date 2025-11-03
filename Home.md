@@ -20,7 +20,7 @@ New to Tac Writer? Start here:
 |---|---|
 | **Just getting started?** | Read [📚 What is Tac Writer?](#what-is-tac-writer) to understand the basics |
 | **Ready to write?** | Jump to [📖 How to Use](#how-to-use) for step-by-step guidance |
-| **Want examples?** | Check out [💡 Creating Organized Paragraphs](#creating-organized-paragraphs) for real-world samples |
+| **Want examples?** | Check out [💡 Creating Organized Paragraphs](https://github.com/big-comm/tac-writer/wiki/Practical-Examples) for real-world samples |
 
 
 ### PT_BR Links:
@@ -28,7 +28,7 @@ New to Tac Writer? Start here:
 |---|---|
 | **Apenas começando?** | Leia [📚 O que é Tac Writer?](#o-que-é-tac-writer) para entender o básico |
 | **Pronto para escrever?** | Vá para [📖 Como Usar](#como-usar) para orientação passo a passo |
-| **Quer exemplos?** | Confira [💡 Organizando Parágrafos Estruturados](#organizando-parágrafos-estruturados) para exemplos reais |
+| **Quer exemplos?** | Confira [💡 Organizando Parágrafos Estruturados](https://github.com/big-comm/tac-writer/wiki/Exemplos-Pr%C3%A1ticos) para exemplos reais |
 
 
 ---
