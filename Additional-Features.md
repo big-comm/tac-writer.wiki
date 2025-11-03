@@ -41,9 +41,9 @@ Heading 2: Social Media and Education
 - Creates a special tone, invites reflection, and contextualizes the theme.
 
 **Usage example:**
-
-"The speech always transcends the speaker; the speaker is the spoken."
-
+```
+"The speech always transcends the speaker; the speaker is the spoken. - Jacques Lacan"
+```
 ---
 
 ## 🖼️ Add Images
