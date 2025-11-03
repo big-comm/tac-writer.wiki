@@ -42,7 +42,7 @@ Título 2: Redes sociais e educação
 
 **Exemplo de uso:**
 
-"> O importante não é vencer todos os dias, mas lutar sempre - Waldemar Valle Martins"
+"_A estrutura deve ser tomada no sentido em que é mais real, em que é o próprio real. - Jacques Lacan_"
 
 ---
 
