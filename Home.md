@@ -27,7 +27,7 @@ New to Tac Writer? Start here:
 | | |
 |---|---|
 | **Apenas começando?** | Leia [📚 O que é Tac Writer?](https://github.com/big-comm/tac-writer/wiki/O-que-%C3%A9-Tac-Writer%3F) para entender o básico |
-| **Pronto para escrever?** | Vá para [📖 Como Usar](#como-usar) para orientação passo a passo |
+| **Pronto para escrever?** | Vá para [📖 Como Usar](https://github.com/big-comm/tac-writer/wiki/Como-usar) para orientação passo a passo |
 | **Quer exemplos?** | Confira [💡 Organizando Parágrafos Estruturados](https://github.com/big-comm/tac-writer/wiki/Exemplos-Pr%C3%A1ticos) para exemplos reais |
 
 
