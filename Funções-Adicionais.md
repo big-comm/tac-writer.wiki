@@ -41,9 +41,9 @@ Título 2: Redes sociais e educação
 - Dá um tom especial, convida à reflexão e contextualiza o tema.
 
 **Exemplo de uso:**
-
+```
 "_A fala sempre ultrapassa o falante, o falante é um falado. - Jacques Lacan_"
-
+```
 ---
 
 ## 🖼️ Adicionar Imagens
