@@ -22,29 +22,14 @@ New to Tac Writer? Start here:
 | **Ready to write?** | Jump to [📖 How to Use](#how-to-use) for step-by-step guidance |
 | **Want examples?** | Check out [💡 Creating Organized Paragraphs](#creating-organized-paragraphs) for real-world samples |
 
----
 
-## 📚 What is Tac Writer?
+### PT_BR Links:
+| | |
+|---|---|
+| **Apenas começando?** | Leia [📚 O que é Tac Writer?](#o-que-é-tac-writer) para entender o básico |
+| **Pronto para escrever?** | Vá para [📖 Como Usar](#como-usar) para orientação passo a passo |
+| **Quer exemplos?** | Confira [💡 Organizando Parágrafos Estruturados](#organizando-parágrafos-estruturados) para exemplos reais |
 
-**Tac Writer** is an innovative tool that combines two powerful methodologies:
-
-### 🧠 TAC Technique (Continuous Argumentation)
-Developed by Narayan Silva, this technique helps you structure paragraphs into clear components:
-- 🎯 **Introduction** - Present your topic
-- 💡 **Argument** - Develop your ideas
-- 📖 **Quote** - Support with sources
-- 🔗 **Argument Resumption** - Continue complex ideas
-- ✅ **Conclusion** - Finalize your thoughts
-
-### ⏱️ Pomodoro Method (Time Management)
-A proven technique that divides work into focused intervals:
-- ✏️ **25 minutes** of focused work
-- ☕ **5 minutes** of break
-- 🎉 After 4 cycles, take a **25-minute break**
-
-**Result:** Better writing + Higher productivity + Less mental fatigue
-
-[👉 Learn more about Tac Writer →](#what-is-tac-writer)
 
 ---
 
@@ -66,39 +51,6 @@ Step-by-step guide to mastering Tac Writer:
 
 [👉 Read the complete guide →](#how-to-use)
 
----
-
-## 📚 Documentation
-
-### Core Guides
-
-| Page | Description | Best For |
-|------|-------------|----------|
-| **[What is Tac Writer?](https://github.com/big-comm/comm-tac-writer/wiki/What-is-Tac-Writer)** | Overview of the TAC Technique and Pomodoro Method | Understanding the basics |
-| **[How to Use](https://github.com/big-comm/comm-tac-writer/wiki/How-to-use)** | Practical guide with examples and best practices | Learning to write structured paragraphs |
-| **[Creating Organized Paragraphs](https://github.com/big-comm/comm-tac-writer/wiki/Creating-Organized-Paragraphs)** | Detailed breakdown of paragraph components | Deep dive into structure |
-
----
-
-## ✨ Key Features
-
-### 🎯 **For Your Writing**
-- ✅ Clear paragraph structure
-- ✅ Better organization
-- ✅ Fewer rewrites needed
-- ✅ Improved idea flow
-
-### ⚡ **For Your Productivity**
-- ✅ Focused work sessions
-- ✅ Strategic breaks
-- ✅ Less procrastination
-- ✅ More work completed
-
-### 🧠 **For Your Well-being**
-- ✅ Less mental fatigue
-- ✅ Better focus
-- ✅ Reduced stress
-- ✅ Sustainable pace
 
 ---
 
@@ -114,77 +66,6 @@ Tac Writer is perfect for:
 | 🎓 **Academics** | Produce well-argued papers and articles |
 | 💼 **Professionals** | Create organized reports and documentation |
 
----
-
-## 💡 How It Works
-
-```
-        START WRITING
-            ↓
-    Choose Paragraph Type
-      ↙              ↘
-New Idea         Continue Complex Idea
-   ↓                    ↓
-INTRODUCTION      ARGUMENT RESUMPTION
-   ↓                    ↓
-ARGUMENT (1-2x)      ARGUMENT (1-2x)
-   ↓                    ↓
-Need Quote?        Need Quote?
-Yes ↓ No           Yes ↓ No
-  ↓                  ↓
-QUOTE           CONCLUSION
-  ↓                  ↓
-back to            DONE ✓
-ARGUMENT
-```
-
----
-
-## 🚀 Getting Started in 3 Steps
-
-### **Step 1: Learn the Basics** 📚
-Read [What is Tac Writer?](https://github.com/big-comm/comm-tac-writer/wiki/What-is-Tac-Writer) to understand how TAC and Pomodoro work together.
-
-### **Step 2: See Examples** 💡
-Check [How to Use](https://github.com/big-comm/comm-tac-writer/wiki/How-to-use) with practical examples and best practices.
-
-### **Step 3: Start Writing** ✍️
-Open Tac Writer and apply what you learned to your first structured paragraph.
-
----
-
-## 📊 Research Backing
-
-Did you know? **63.6%** of students actively use the Pomodoro Method for studying! 
-*Source: 2023 Study on Study Techniques*
-
-This proves that combining structure + time management = **maximum productivity**.
-
----
-
-## 🤝 Community
-
-**Tac Writer** is part of the [Big Community](https://github.com/big-comm) project, created by developers passionate about improving academic tools.
-
-- 💻 Open Source
-- 🌍 Community-Driven
-- 📈 Always Improving
-
----
-
-## ❓ Frequently Asked Questions
-
-**Q: Is Tac Writer hard to learn?**  
-A: No! It uses simple, intuitive components. Most users understand it within 30 minutes.
-
-**Q: Can I use it for any type of writing?**  
-A: Yes! While designed for academic writing, the TAC technique works for essays, articles, reports, and more.
-
-**Q: How long before I see results?**  
-A: Many users report better writing quality after their first paragraph. Productivity gains typically show within a week.
-
-**Q: Is there a learning curve?**  
-A: Minimal! Tac Writer is designed to be user-friendly while powerful.
 
 ---
 
