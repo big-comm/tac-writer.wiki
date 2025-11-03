@@ -238,8 +238,8 @@ Todos os exemplos seguem o mesmo padrão visual com componentes codificados por 
 |---------|--------|---------|
 | **Conceito único** | Parágrafo Simples | Definição de vertebrados |
 | **Definição + Evidência de Apoio** | Simples + Citação | BigCommunity + citação tecnológica |
-| **Teoria complexa** | Parágrafos Interconectados | Psicanálise + EI |
-| **Precisa de esclarecimento em 2 partes** | Retomada Argumentativa | Impactos de longo prazo de EI |
+| **Teoria complexa** | Parágrafos Interconectados | Psicanálise + EI - usa Retomada Argumentativa  |
+
 
 ---
 
