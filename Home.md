@@ -23,7 +23,7 @@ New to Tac Writer? Start here:
 | **Want examples?** | Check out [💡 Creating Organized Paragraphs](https://github.com/big-comm/tac-writer/wiki/Practical-Examples) for real-world samples |
 
 
-### 🇧🇷 PT_BR Links:
+## 🇧🇷 PT_BR Links:
 | | |
 |---|---|
 | **Apenas começando?** | Leia [📚 O que é Tac Writer?](https://github.com/big-comm/tac-writer/wiki/O-que-%C3%A9-Tac-Writer%3F) para entender o básico |
