@@ -18,8 +18,8 @@ New to Tac Writer? Start here:
 
 | | |
 |---|---|
-| **Just getting started?** | Read [📚 What is Tac Writer?](#what-is-tac-writer) to understand the basics |
-| **Ready to write?** | Jump to [📖 How to Use](#how-to-use) for step-by-step guidance |
+| **Just getting started?** | Read [📚 What is Tac Writer?](https://github.com/big-comm/tac-writer/wiki/What-is-Tac-Writer%3F) to understand the basics |
+| **Ready to write?** | Jump to [📖 How to Use](https://github.com/big-comm/tac-writer/wiki/How-to-use) for step-by-step guidance |
 | **Want examples?** | Check out [💡 Creating Organized Paragraphs](https://github.com/big-comm/tac-writer/wiki/Practical-Examples) for real-world samples |
 
 
