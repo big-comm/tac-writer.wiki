@@ -80,6 +80,30 @@ Education is a fundamental right of the citizen.¹.
 1: According to Article 205 of the Brazilian Constitution, education is a right of all and a duty of the State and the family.
 ```
 
+## 🔍 Word Search
+
+**When to use:** To search for specific words or terms across your entire project.
+
+- Use the search function to quickly locate a word in your document.
+- The search highlights the word in the first dialog box where it appears.
+- Click the down arrow icon to continue searching for the same word in other dialog boxes throughout your project.
+- Essential for revisions, consistency checks, and locating specific references or terms.
+
+**How it works:**
+
+1. Open the search function (usually via keyboard shortcut or search icon)
+2. Type the word you want to find
+3. The first occurrence will be highlighted
+4. Click the down arrow (↓) to move to the next occurrence
+5. Continue clicking to navigate through all instances of the word
+
+**Usage example:**
+
+```
+Search for: "education"
+Result: Found in Introduction → Click ↓ → Found in Argument → Click ↓ → Found in Conclusion
+```
+
 ---
 
 ## 💡 Important Tips
