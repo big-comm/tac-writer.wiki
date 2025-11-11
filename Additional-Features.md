@@ -91,7 +91,7 @@ Education is a fundamental right of the citizen.¹.
 
 **How it works:**
 
-1. Open the search function (usually via keyboard shortcut or search icon)
+1. Open the search function (search icon)
 2. Type the word you want to find
 3. The first occurrence will be highlighted
 4. Click the down arrow (↓) to move to the next occurrence
