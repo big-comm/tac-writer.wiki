@@ -62,6 +62,23 @@ Imagem: Gráfico de distribuição dos vertebrados
 (image-file.png)
 Legenda: Comparativo entre classes de vertebrados (fonte: Biol. Mod., 2023, p.88)
 ```
+---
+
+## 📌 Notas de Rodapé
+
+**Quando usar:** Para complementar, referenciar ou explicar dados e conceitos usados nas caixas de diálogo (Introdução, Argumento, Retomada Argumentativa e Conclusão).
+
+- As notas de rodapé permitem adicionar comentários, explicações, fontes de pesquisa ou observações sem interromper o fluxo do texto principal.
+- São ideais para referências bibliográficas, definições de termos ou acréscimos não essenciais à leitura, mas importantes para aprofundamento.
+- Funcionam perfeitamente dentro de qualquer uma das caixas de diálogo principais do Tac Writer.
+
+**Exemplo de uso:**
+
+```
+A educação é um direito fundamental do cidadão¹.
+
+1: Segundo o artigo 205 da Constituição Brasileira, a educação é direito de todos e dever do Estado e da família.
+```
 
 ---
 
