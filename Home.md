@@ -30,6 +30,24 @@ Tac Writer is available in different package formats to suit your Linux distribu
 
 ---
 
+## 📦🇧🇷 Versões Disponíveis
+
+O Tac Writer está disponível em diferentes formatos de pacotes para atender sua distribuição Linux:
+
+| Formato | Compatível Com | Status | Download |
+|---------|----------------|--------|----------|
+| **📦 .pkg** | Arch Linux e derivadas | ✅ Todas as funções funcionando | [Download Última Versão](https://github.com/big-comm/tac-writer/releases) |
+| **📦 AppImage** | Todas as distribuições Linux | ⚠️ Spellchecker ainda não funcional | [Download Última Versão](https://github.com/big-comm/tac-writer/releases) |
+
+### 🔍 Escolha Seu Pacote:
+
+- **Usuários Arch Linux**: Baixe o arquivo `.pkg`, abra o terminal na pasta e instale com `sudo pacman -U nome-do-pacote` (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
+- **Outras distribuições**: Baixe o `.AppImage`, clique com botão direito e ative "abrir como executável", depois basta dar duplo clique (Tac Writer será adicionado ao seu menu/inicializador, você pode abrir de lá)
+
+> **⚠️ Nota Importante:** No formato AppImage, a função de spellchecker ainda não está funcional. Estamos trabalhando para corrigir isso em próximas versões. Para funcionalidade completa, usuários do Arch Linux devem usar o formato `.pkg`.
+
+---
+
 ## 🚀 Quick Start
 
 New to Tac Writer? Start here:
