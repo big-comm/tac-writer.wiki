@@ -64,7 +64,7 @@ Caption: Comparison between vertebrate classes (source: Biol. Mod., 2023, p.88)
 ```
 ---
 
-## 📌 Notas de Rodapé
+## 📌 Footnotes
 
 **When to use:** To complement, reference, or explain data and concepts used in the dialog boxes (Introduction, Argument, Argumentative Resumption, and Conclusion).
 
