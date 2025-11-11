@@ -21,6 +21,7 @@ New to Tac Writer? Start here:
 | **Just getting started?** | Read [📚 What is Tac Writer?](https://github.com/big-comm/tac-writer/wiki/What-is-Tac-Writer%3F) to understand the basics |
 | **Ready to write?** | Jump to [📖 How to Use](https://github.com/big-comm/tac-writer/wiki/How-to-use) for step-by-step guidance |
 | **Want examples?** | Check out [💡 Creating Organized Paragraphs](https://github.com/big-comm/tac-writer/wiki/Practical-Examples) for real-world samples |
+| **knowing additional features** | Check out [🛠️ Additional Features](https://github.com/big-comm/tac-writer/wiki/Additional-Features) to learn how to use all resources |
 
 
 ## 🇧🇷 PT_BR Links:
