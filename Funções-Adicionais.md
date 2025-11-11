@@ -79,6 +79,31 @@ A educação é um direito fundamental do cidadão¹.
 1: Segundo o artigo 205 da Constituição Brasileira, a educação é direito de todos e dever do Estado e da família.
 ```
 
+## 🔍 Busca por Palavras
+
+**Quando usar:** Para procurar termos ou palavras específicas em todo o seu projeto.
+
+- Use a função de busca para localizar rapidamente uma palavra em seu documento.
+- A busca encontra a palavra na primeira caixa de diálogo onde ela aparece.
+- Clique no ícone da seta para baixo (↓) para continuar procurando pela mesma palavra nas demais caixas de diálogo.
+- Essencial para revisões, verificações de consistência e localização de referências específicas ou termos-chave.
+
+**Como funciona:**
+
+1. Abra a função de busca (ícone de busca)
+2. Digite a palavra que você deseja encontrar
+3. A primeira ocorrência será destacada
+4. Clique na seta para baixo (↓) para mover para a próxima ocorrência
+5. Continue clicando para navegar através de todas as instâncias da palavra
+
+**Exemplo de uso:**
+
+```
+Busca por: "educação"
+Resultado: Encontrado em Introdução → Clique ↓ → Encontrado em Argumento → Clique ↓ → Encontrado em Conclusão
+```
+
+
 ---
 
 ## 💡 Dicas Importantes
