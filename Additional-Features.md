@@ -62,6 +62,23 @@ Image: Chart of vertebrate distribution
 (image-file.png)
 Caption: Comparison between vertebrate classes (source: Biol. Mod., 2023, p.88)
 ```
+---
+
+## 📌 Notas de Rodapé
+
+**When to use:** To complement, reference, or explain data and concepts used in the dialog boxes (Introduction, Argument, Argumentative Resumption, and Conclusion).
+
+- Footnotes allow you to add comments, explanations, research sources, or observations without interrupting the flow of the main text.
+
+- They are ideal for bibliographic references, definitions of terms, or additions that are not essential to the reading but important for further study.
+
+**Exemplo de uso:**
+
+```
+Education is a fundamental right of the citizen.¹.
+
+1: According to Article 205 of the Brazilian Constitution, education is a right of all and a duty of the State and the family.
+```
 
 ---
 
