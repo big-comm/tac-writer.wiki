@@ -70,7 +70,6 @@ Legenda: Comparativo entre classes de vertebrados (fonte: Biol. Mod., 2023, p.88
 
 - As notas de rodapé permitem adicionar comentários, explicações, fontes de pesquisa ou observações sem interromper o fluxo do texto principal.
 - São ideais para referências bibliográficas, definições de termos ou acréscimos não essenciais à leitura, mas importantes para aprofundamento.
-- Funcionam perfeitamente dentro de qualquer uma das caixas de diálogo principais do Tac Writer.
 
 **Exemplo de uso:**
 
