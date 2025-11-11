@@ -2,7 +2,7 @@
 
 <div align="center">
 
-## Welcome to Tac Writer! ✍️
+## Welcome to Tac Writer! / Bem-vindo ao Tac Writer! ✍️
 
 **Structured Writing Made Simple**
 
