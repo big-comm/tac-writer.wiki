@@ -106,72 +106,95 @@ Result: Found in Introduction → Click ↓ → Found in Argument → Click ↓ 
 
 ---
 
-# AI Assistent for textual review
-AI Assistent has a especific prompt to review text considering ortographic, gramatical and semantic issues and improviments.
-To use it, you need first to set API configuration in Preferences.
-[insert preferences image]
+## 👤 AI Assistent for Textual Review
 
-You have three options: Gemini from [AiStudioGoogle](https://aistudio.google.com/); Multiple options from [Groq](https://groq.com/) and Multiple options from [Openrouter](https://openrouter.ai/).
+**Enhance your text quality with automatic review of spelling, grammar, and semantics — all directly in Tac Writer!**
 
-Copy and paste model and API key to its boxes.
+### 💡 What Does It Do?
 
-## How to set yourt api configuration?
-**Ai Google Studio:**
-1. Log in/Sign up;
-2. Get API Key
-[insert image]
-3. Create API key
-[insert image]
-4. Name it and choose terminal as project
-[insert image]
-5. Copy API key
-[insert image]
-6. Dashboard/Main page choose and copy model
-[insert image]
+The **AI Assistent** was designed to review, correct, and suggest improvements to your text, analyzing everything from minor errors to clarity and coherence suggestions. This feature uses advanced artificial intelligence to elevate the quality of your writing project.
 
-**Groq:**
-1. Log in/Sign up;
-2. Developers menu, create API key
-[insert image]
-3. Create API key
-[insert image]
-4. Name it
-[insert image]
-5. Copy you API code (once this box it's closed, you won't be able to copy again);
-[insert image]
-6. Click on Playground to see models
-[insert image]
-7. Choose and copy model
-[insert image]
-
-**OpenRouter:**
-1. Log in/Sign up;
-2. Click on profile pic, then keys;
-[insert image]
-3. Create API key;
-[insert image]
-4. Name it, then click on Create button;
-[insert image]
-5. Copy API code (once this box it's closed, you won't be able to copy again);
-[insert image]
-6. In header menu, click on Models
-[insert image]
-7. Search for free and then copy model your choice (if don't want to use paid models)
-[insert image]
-
-**After you set your API configuration, click on AI Assistent icon.**
-[insert ai image]
-Now all you have to do is to upload you PDF exported file respecting characters limit (depending on API chosen) and wait.
-If there is any error you'll saw a message in the bottom of Tac Writer. Pay attention.
-[insert image]
-
-
-
-## 💡 Important Tips
-
-- Pay attention to API billings, in openrouter, if you don't choose free models a billing will be created for you. For Groq, only groq/compound-mini is free.
-- Choose images from reliable sources and mention the source in the caption.
 ---
+
+### ⚙️ How to Configure the API?
+
+Before using the AI Assistent, configure the API in Tac Writer's Preferences.
+
+- Go to: *Preferences → AI Integrations*
+<img width="227" height="324" alt="tac-1" src="https://github.com/user-attachments/assets/d40a97ef-350e-40e3-979c-255aa4fd4163" />
+
+- Choose from the available options:
+  - **Gemini (Google AI Studio)**
+  - **OpenRouter**
+
+
+
+#### **Google AI Studio**
+1. Log in or sign up.
+2. Generate your API key.  
+<img width="207" height="152" alt="gemini-1" src="https://github.com/user-attachments/assets/6233c5a0-9021-4516-acb0-08c264c2f0ee" />
+<img width="400" height="74" alt="gemini-2" src="https://github.com/user-attachments/assets/6515052d-659f-4f9a-86df-8e9b4b17de70" />
+
+
+3. Name it, select terminal as the project, and copy the key.
+<img width="313" height="176" alt="gemini-3" src="https://github.com/user-attachments/assets/145aafbe-103f-4777-889e-fd0d944fb1ed" />
+<img width="295" height="132" alt="gemini-4" src="https://github.com/user-attachments/assets/6f68c769-3b05-4780-bb31-7086d9a1b082" />
+
+
+4. Choose and copy the model.  
+<img width="433" height="140" alt="gemini-5" src="https://github.com/user-attachments/assets/d80fc9f7-dd81-4c72-9fca-479ad5cf9c8a" />
+
+#### **OpenRouter**
+1. Log in or sign up.
+2. From your profile, access "Keys" to create an API key.
+<img width="193" height="416" alt="openrouter-1" src="https://github.com/user-attachments/assets/b5acfc76-aa0e-4e14-acd9-b9c1bc7f012b" />
+<img width="424" height="92" alt="openrouter-2" src="https://github.com/user-attachments/assets/6970e451-9121-49e1-b3bb-4a8761d73e06" />
+
+3. Name it and click "Create".  
+<img width="319" height="310" alt="openrouter-3" src="https://github.com/user-attachments/assets/916dbc92-125b-4392-9535-8540eda19302" />
+
+4. Copy the code.  
+<img width="311" height="198" alt="openrouter-4" src="https://github.com/user-attachments/assets/76506e2e-9364-45d7-ae19-079e3dcb22bc" />
+
+
+5. In the top menu, go to "Models".  
+<img width="349" height="100" alt="openrouter-5" src="https://github.com/user-attachments/assets/4a5823c0-46e7-4ff1-9b7e-36e380effb1a" />
+
+
+6. Search for "free" models if you want to avoid charges. Copy model name.  
+<img width="412" height="160" alt="Captura de tela de 2025-11-24 12-54-27" src="https://github.com/user-attachments/assets/c6c3dce3-7b93-46b0-b356-bdcbac1f288b" />
+
+
+### Copy and paste the model and API key into their respective fields.
+<img width="490" height="411" alt="Captura de tela de 2025-11-24 12-55-37" src="https://github.com/user-attachments/assets/b56bf511-6534-44fb-b034-51083900c2a6" />
+
+
+
+---
+
+### 🤖 How to Use the Assistent?
+
+1. After configuring the API, click on the AI Assistent icon.  
+<img width="281" height="128" alt="tac-3" src="https://github.com/user-attachments/assets/23b60cfd-ba6b-47ae-bf81-2938a4348795" />
+
+
+2. Upload your PDF file (note the character limit of your chosen API).
+<img width="487" height="390" alt="Captura de tela de 2025-11-24 12-58-18" src="https://github.com/user-attachments/assets/d07c3a36-7b8c-419e-a789-573452397194" />
+
+3. Wait for the automatic analysis.  
+   - If there are any errors, an informative message will appear at the bottom of Tac Writer.  
+
+
+---
+
+### 📋 Important Tips
+
+- Pay attention to billing with paid models: some providers may charge if free models are not selected.
+- Images and figures: always use reliable sources and cite them in the caption field.
+- Groq offers the model `groq/compound-mini` for free.
+
+---
+
 
 <div align="center">
 
