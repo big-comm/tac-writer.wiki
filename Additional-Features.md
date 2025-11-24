@@ -191,7 +191,6 @@ Before using the AI Assistent, configure the API in Tac Writer's Preferences.
 
 - Pay attention to billing with paid models: some providers may charge if free models are not selected.
 - Images and figures: always use reliable sources and cite them in the caption field.
-- Groq offers the model `groq/compound-mini` for free.
 
 ---
 
