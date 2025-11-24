@@ -106,10 +106,71 @@ Result: Found in Introduction → Click ↓ → Found in Argument → Click ↓ 
 
 ---
 
+# AI Assistent for textual review
+AI Assistent has a especific prompt to review text considering ortographic, gramatical and semantic issues and improviments.
+To use it, you need first to set API configuration in Preferences.
+[insert preferences image]
+
+You have three options: Gemini from [AiStudioGoogle](https://aistudio.google.com/); Multiple options from [Groq](https://groq.com/) and Multiple options from [Openrouter](https://openrouter.ai/).
+
+Copy and paste model and API key to its boxes.
+
+## How to set yourt api configuration?
+**Ai Google Studio:**
+1. Log in/Sign up;
+2. Get API Key
+[insert image]
+3. Create API key
+[insert image]
+4. Name it and choose terminal as project
+[insert image]
+5. Copy API key
+[insert image]
+6. Dashboard/Main page choose and copy model
+[insert image]
+
+**Groq:**
+1. Log in/Sign up;
+2. Developers menu, create API key
+[insert image]
+3. Create API key
+[insert image]
+4. Name it
+[insert image]
+5. Copy you API code (once this box it's closed, you won't be able to copy again);
+[insert image]
+6. Click on Playground to see models
+[insert image]
+7. Choose and copy model
+[insert image]
+
+**OpenRouter:**
+1. Log in/Sign up;
+2. Click on profile pic, then keys;
+[insert image]
+3. Create API key;
+[insert image]
+4. Name it, then click on Create button;
+[insert image]
+5. Copy API code (once this box it's closed, you won't be able to copy again);
+[insert image]
+6. In header menu, click on Models
+[insert image]
+7. Search for free and then copy model your choice (if don't want to use paid models)
+[insert image]
+
+**After you set your API configuration, click on AI Assistent icon.**
+[insert ai image]
+Now all you have to do is to upload you PDF exported file respecting characters limit (depending on API chosen) and wait.
+If there is any error you'll saw a message in the bottom of Tac Writer. Pay attention.
+[insert image]
+
+
+
 ## 💡 Important Tips
 
+- Pay attention to API billings, in openrouter, if you don't choose free models a billing will be created for you. For Groq, only groq/compound-mini is free.
 - Choose images from reliable sources and mention the source in the caption.
-
 ---
 
 <div align="center">
