@@ -103,14 +103,101 @@ Busca por: "educação"
 Resultado: Encontrado em Introdução → Clique ↓ → Encontrado em Argumento → Clique ↓ → Encontrado em Conclusão
 ```
 
+---
+
+## 👤 Assistente de IA para Revisão Textual
+
+**Potencialize a qualidade do seu texto com revisão automática de ortografia, gramática e semântica — tudo direto no Tac Writer!**
+
+### 💡 O que faz?
+
+O **Assistente de IA** foi projetado para revisar, corrigir e sugerir melhorias no seu texto, analisando desde pequenos erros até sugestões de clareza e coesão. Este recurso utiliza inteligência artificial avançada para elevar a qualidade do seu projeto de escrita.
 
 ---
 
-## 💡 Dicas Importantes
+### ⚙️ Como Configurar a API?
 
-- Escolha imagens de fontes confiáveis e mencione a fonte na legenda.
+Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Writer.
+
+- Acesse: *Preferências → Integrações de IA*
+<img width="227" height="324" alt="tac-1" src="https://github.com/user-attachments/assets/d40a97ef-350e-40e3-979c-255aa4fd4163" />
+
+- Escolha entre as opções disponíveis:
+  - **Gemini (Google AI Studio)**
+  - **OpenRouter**
+
+
+
+#### **Google AI Studio**
+1. Faça login ou cadastre-se.
+2. Gere sua chave de API.  
+<img width="207" height="152" alt="gemini-1" src="https://github.com/user-attachments/assets/6233c5a0-9021-4516-acb0-08c264c2f0ee" />
+<img width="400" height="74" alt="gemini-2" src="https://github.com/user-attachments/assets/6515052d-659f-4f9a-86df-8e9b4b17de70" />
+
+
+3. Nomeie, selecione terminal como projeto e copie a chave.
+<img width="313" height="176" alt="gemini-3" src="https://github.com/user-attachments/assets/145aafbe-103f-4777-889e-fd0d944fb1ed" />
+<img width="295" height="132" alt="gemini-4" src="https://github.com/user-attachments/assets/6f68c769-3b05-4780-bb31-7086d9a1b082" />
+
+
+4. Escolha e copie o modelo.  
+<img width="433" height="140" alt="gemini-5" src="https://github.com/user-attachments/assets/d80fc9f7-dd81-4c72-9fca-479ad5cf9c8a" />
+
+#### **OpenRouter**
+1. Faça login ou cadastre-se.
+2. No seu perfil, acesse "Keys" para criar uma chave de API.
+<img width="193" height="416" alt="openrouter-1" src="https://github.com/user-attachments/assets/b5acfc76-aa0e-4e14-acd9-b9c1bc7f012b" />
+<img width="424" height="92" alt="openrouter-2" src="https://github.com/user-attachments/assets/6970e451-9121-49e1-b3bb-4a8761d73e06" />
+
+3. Nomeie e clique em "Create".  
+<img width="319" height="310" alt="openrouter-3" src="https://github.com/user-attachments/assets/916dbc92-125b-4392-9535-8540eda19302" />
+
+4. Copie o código.  
+<img width="311" height="198" alt="openrouter-4" src="https://github.com/user-attachments/assets/76506e2e-9364-45d7-ae19-079e3dcb22bc" />
+
+
+5. No menu superior, acesse "Models".  
+<img width="349" height="100" alt="openrouter-5" src="https://github.com/user-attachments/assets/4a5823c0-46e7-4ff1-9b7e-36e380effb1a" />
+
+
+6. Procure por modelos "free" se quiser evitar cobranças. Copie o nome do modelo.  
+<img width="412" height="160" alt="Captura de tela de 2025-11-24 12-54-27" src="https://github.com/user-attachments/assets/c6c3dce3-7b93-46b0-b356-bdcbac1f288b" />
+
+
+### Copie e cole o modelo e a chave de API nos seus respectivos campos.
+<img width="490" height="411" alt="Captura de tela de 2025-11-24 12-55-37" src="https://github.com/user-attachments/assets/b56bf511-6534-44fb-b034-51083900c2a6" />
+
+
 
 ---
+
+### 🤖 Como Usar o Assistente?
+
+1. Após configurar a API, clique no ícone do Assistente de IA.  
+<img width="281" height="128" alt="tac-3" src="https://github.com/user-attachments/assets/23b60cfd-ba6b-47ae-bf81-2938a4348795" />
+
+
+2. Faça upload do seu arquivo PDF (observe o limite de caracteres da API escolhida).
+<img width="487" height="390" alt="Captura de tela de 2025-11-24 12-58-18" src="https://github.com/user-attachments/assets/d07c3a36-7b8c-419e-a789-573452397194" />
+
+3. Aguarde a análise automática.  
+   - Se houver qualquer erro, uma mensagem informativa aparecerá no rodapé do Tac Writer.  
+
+
+---
+
+### 📋 Dicas Importantes
+
+- Atente-se à cobrança com modelos pagos: alguns provedores podem cobrar se modelos gratuitos não forem selecionados.
+- Imagens e figuras: sempre utilize fontes confiáveis e cite-as no campo de legenda.
+
+---
+
+### 🚀 Aproveite o Máximo do Tac Writer
+
+Use a revisão automatizada para elevar ainda mais a clareza, objetividade e correção dos seus textos!
+
+
 
 <div align="center">
 
