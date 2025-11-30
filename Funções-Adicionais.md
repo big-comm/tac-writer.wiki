@@ -182,7 +182,7 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 <img width="487" height="390" alt="Captura de tela de 2025-11-24 12-58-18" src="https://github.com/user-attachments/assets/d07c3a36-7b8c-419e-a789-573452397194" />
 
 3. Aguarde a análise automática.  
-   - Se houver qualquer erro, uma mensagem informativa aparecerá no rodapé do Tac Writer.  
+   - Se houver qualquer erro, uma mensagem informativa aparecerá.  
 
 
 ---
@@ -190,6 +190,7 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 ### 📋 Dicas Importantes
 
 - Atente-se à cobrança com modelos pagos: alguns provedores podem cobrar se modelos gratuitos não forem selecionados.
+- Ao gerar o resultado do Assistente de IA, copie e cole o texto num editor de texto e salve com a extensão md (basta digitar .md ao final do nome do arquivo), isso tornará o arquivo com visual mais organizado e com pontos de destaque.
 - Imagens e figuras: sempre utilize fontes confiáveis e cite-as no campo de legenda.
 
 ---
