@@ -128,7 +128,7 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 
 
 
-#### **Google AI Studio**
+[**Google AI Studio**](https://aistudio.google.com/)
 1. Faça login ou cadastre-se.
 2. Gere sua chave de API.  
 <img width="207" height="152" alt="gemini-1" src="https://github.com/user-attachments/assets/6233c5a0-9021-4516-acb0-08c264c2f0ee" />
@@ -143,7 +143,7 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 4. Escolha e copie o modelo. Remova o início "models/" deixando apenas o nome do modelo em si (somente no Gemini).  
 <img width="433" height="140" alt="gemini-5" src="https://github.com/user-attachments/assets/d80fc9f7-dd81-4c72-9fca-479ad5cf9c8a" />
 
-#### **OpenRouter**
+[**OpenRouter**](https://openrouter.ai/)
 1. Faça login ou cadastre-se.
 2. No seu perfil, acesse "Keys" para criar uma chave de API.
 <img width="193" height="416" alt="openrouter-1" src="https://github.com/user-attachments/assets/b5acfc76-aa0e-4e14-acd9-b9c1bc7f012b" />
