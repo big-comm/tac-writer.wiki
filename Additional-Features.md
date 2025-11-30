@@ -129,7 +129,7 @@ Before using the AI Assistent, configure the API in Tac Writer's Preferences.
 
 
 ##
-[**Google AI Studio - Gemini](https://aistudio.google.com/)
+[**Google AI Studio - Gemini**](https://aistudio.google.com/)
 1. Log in or sign up.
 2. Generate your API key.  
 <img width="207" height="152" alt="gemini-1" src="https://github.com/user-attachments/assets/6233c5a0-9021-4516-acb0-08c264c2f0ee" />
