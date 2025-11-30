@@ -164,6 +164,7 @@ Antes de usar o Assistente de IA, configure a API nas Preferências do Tac Write
 <img width="412" height="160" alt="Captura de tela de 2025-11-24 12-54-27" src="https://github.com/user-attachments/assets/c6c3dce3-7b93-46b0-b356-bdcbac1f288b" />
 
 
+##
 ### Copie e cole o modelo e a chave de API nos seus respectivos campos.
 <img width="490" height="411" alt="Captura de tela de 2025-11-24 12-55-37" src="https://github.com/user-attachments/assets/b56bf511-6534-44fb-b034-51083900c2a6" />
 
