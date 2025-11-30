@@ -128,8 +128,8 @@ Before using the AI Assistent, configure the API in Tac Writer's Preferences.
   - **OpenRouter**
 
 
-
-#### **Google AI Studio**
+##
+[**Google AI Studio - Gemini](https://aistudio.google.com/)
 1. Log in or sign up.
 2. Generate your API key.  
 <img width="207" height="152" alt="gemini-1" src="https://github.com/user-attachments/assets/6233c5a0-9021-4516-acb0-08c264c2f0ee" />
@@ -144,7 +144,9 @@ Before using the AI Assistent, configure the API in Tac Writer's Preferences.
 4. Choose and copy the model. Remove "models/", only use model name itself (required only for Gemini). 
 <img width="433" height="140" alt="gemini-5" src="https://github.com/user-attachments/assets/d80fc9f7-dd81-4c72-9fca-479ad5cf9c8a" />
 
-#### **OpenRouter**
+
+##
+[**OpenRouter**](https://openrouter.ai/)
 1. Log in or sign up.
 2. From your profile, access "Keys" to create an API key.
 <img width="193" height="416" alt="openrouter-1" src="https://github.com/user-attachments/assets/b5acfc76-aa0e-4e14-acd9-b9c1bc7f012b" />
@@ -165,6 +167,7 @@ Before using the AI Assistent, configure the API in Tac Writer's Preferences.
 <img width="412" height="160" alt="Captura de tela de 2025-11-24 12-54-27" src="https://github.com/user-attachments/assets/c6c3dce3-7b93-46b0-b356-bdcbac1f288b" />
 
 
+##
 ### Copy and paste the model and API key into their respective fields.
 <img width="490" height="411" alt="Captura de tela de 2025-11-24 12-55-37" src="https://github.com/user-attachments/assets/b56bf511-6534-44fb-b034-51083900c2a6" />
 
@@ -189,7 +192,8 @@ Before using the AI Assistent, configure the API in Tac Writer's Preferences.
 
 ### 📋 Important Tips
 
-- Pay attention to billing with paid models: some providers may charge if free models are not selected.
+- Pay attention to billing with paid models: some providers may charge if free models are not selected. OpenRouter has a good paid options buying credits.
+- When generating the AI ​​Assistant output, copy and paste the text into a text editor and save it with the .md extension (simply add .md to the end of the file name). This will make the file look more organized and highlight key points.
 - Images and figures: always use reliable sources and cite them in the caption field.
 
 ---
