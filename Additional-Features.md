@@ -136,7 +136,7 @@ Before using the AI Assistent, configure the API in Tac Writer's Preferences.
 <img width="400" height="74" alt="gemini-2" src="https://github.com/user-attachments/assets/6515052d-659f-4f9a-86df-8e9b4b17de70" />
 
 
-3. Name it, select terminal as the project, and copy the key.
+3. Name it, create a project name, and copy the key.
 <img width="313" height="176" alt="gemini-3" src="https://github.com/user-attachments/assets/145aafbe-103f-4777-889e-fd0d944fb1ed" />
 <img width="295" height="132" alt="gemini-4" src="https://github.com/user-attachments/assets/6f68c769-3b05-4780-bb31-7086d9a1b082" />
 
